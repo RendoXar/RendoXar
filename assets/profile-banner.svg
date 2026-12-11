@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title description">
+<title id="title">RENDOXAR // CREATIVE AND TECH HQ</title>
+<desc id="description">A dark cyan and magenta technical banner with a geometric rising phoenix. Build. Refine. Create.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08101c"/><stop offset=".58" stop-color="#111725"/><stop offset="1" stop-color="#090c16"/></linearGradient>
+ <radialGradient id="blue"><stop stop-color="#087b9f" stop-opacity=".24"/><stop offset="1" stop-color="#087b9f" stop-opacity="0"/></radialGradient>
+ <radialGradient id="pink"><stop stop-color="#a52681" stop-opacity=".24"/><stop offset="1" stop-color="#a52681" stop-opacity="0"/></radialGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#66e4f4"/><stop offset=".48" stop-color="#85bafa"/><stop offset="1" stop-color="#ed79cb"/></linearGradient>
+ <linearGradient id="leftWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6fe6f5"/><stop offset="1" stop-color="#284967"/></linearGradient>
+ <linearGradient id="rightWing" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#ed83d7"/><stop offset="1" stop-color="#493157"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7999b0" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+<ellipse cx="160" cy="210" rx="570" ry="370" fill="url(#blue)"/>
+<ellipse cx="1130" cy="130" rx="340" ry="280" fill="url(#pink)"/>
+<rect x="1" y="1" width="1278" height="418" rx="19" fill="none" stroke="#384759" stroke-width="2"/>
+<path d="M28 66V28H66M1214 28H1252V66M28 354V392H66M1214 392H1252V354" fill="none" stroke="url(#accent)" stroke-width="2"/>
+<g fill="none" stroke="#5d849d" stroke-opacity=".26">
+ <circle cx="1009" cy="202" r="151" stroke-dasharray="3 7"/>
+ <circle cx="1009" cy="202" r="126"/>
+ <circle cx="1009" cy="202" r="101" stroke-dasharray="1 9"/>
+ <path d="M836 202H1182M1009 36V368M888 81L1130 323M1130 81L888 323"/>
+ <path d="M800 82H856L875 101M1198 320H1143L1125 302"/>
+</g>
+<g transform="translate(1009 198)" stroke-linejoin="round">
+ <path d="M-15 33L-74 11L-133-64L-62-29L-112-111L-32-53L-5-8Z" fill="#163143" stroke="url(#leftWing)" stroke-width="2.1"/>
+ <path d="M15 33L74 11L133-64L62-29L112-111L32-53L5-8Z" fill="#30203c" stroke="url(#rightWing)" stroke-width="2.1"/>
+ <path d="M-12 25L-75 7L-105-35L-45-8M-5 5L-40-35L-88-85" fill="none" stroke="#61ddf3" stroke-opacity=".7" stroke-width="1.5"/>
+ <path d="M12 25L75 7L105-35L45-8M5 5L40-35L88-85" fill="none" stroke="#ef82d3" stroke-opacity=".7" stroke-width="1.5"/>
+ <path d="M0-57L13-40L24-39L10-28L16 9L35 40L14 34L0 99L-14 34L-35 40L-16 9L-10-28L-5-41Z" fill="url(#accent)"/>
+ <path d="M0 10L0 82M-38 55L0 112L38 55" stroke="url(#accent)" fill="none" stroke-width="2"/>
+ <circle cx="0" cy="-37" r="2" fill="#08101c"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="64" y="72" font-size="16" letter-spacing="4" font-weight="600" fill="#71dce9">PERSONAL CREATIVE &amp; TECH HUB</text>
+ <text x="60" y="164" font-size="83" letter-spacing="5" font-weight="800" fill="#eaf3fa">RENDOXAR<tspan fill="url(#accent)"> //</tspan></text>
+ <text x="64" y="213" font-size="23" letter-spacing="5" font-weight="600" fill="#9bb6cb">BUILD. REFINE. CREATE.</text>
+ <path d="M64 246H725" stroke="#3b556b" stroke-width="1"/>
+ <path d="M64 246H228" stroke="url(#accent)" stroke-width="3"/>
+ <text x="64" y="285" font-size="20" fill="#cad9e5">Software · Web · Design · Gaming</text>
+ <text x="64" y="317" font-size="16" fill="#9cb1c3">Independent projects. Practical tools. A world of ideas.</text>
+ <text x="64" y="371" font-size="13" letter-spacing="3" fill="#77cbd8">CURIOUS BY NATURE</text>
+ <text x="1213" y="371" text-anchor="end" font-size="13" letter-spacing="3" fill="#d58bc7">CREATIVE BY CHOICE</text>
+</g>
+</svg>
