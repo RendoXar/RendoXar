@@ -1,94 +1,106 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="RENDOXAR // Creative &amp; Tech Hub — Build. Refine. Create." width="100%">
+<img src="assets/profile-banner.svg" alt="RENDOXAR — Build. Refine. Create." width="100%">
 
-[**🌐 RENDOXAR HQ**](https://rendoxar.de/) &nbsp;·&nbsp; [**IMAGEXAR**](https://github.com/RendoXar/ImageXar) &nbsp;·&nbsp; [**↓ RELEASES**](https://github.com/RendoXar/ImageXar/releases)
+**Independent software. Creative projects. A place for ideas.**
+
+[RENDOXAR HQ](https://rendoxar.de/) · [Software](#xar-utility-family) · [Repositories](https://github.com/RendoXar?tab=repositories)
+
+[English](README.md) · [Deutsch](README.de.md)
 
 </div>
 
-## 01 // THE PERSON BEHIND RENDOXAR
+## Welcome to RendoXar
 
-Hey, I'm **RendoXar** — an independent hobby developer, technology enthusiast and gamer.
+I'm **RendoXar**, an independent hobby developer, technology enthusiast and gamer. This is where I build standalone desktop utilities, my personal website and creative projects. I build software to solve real problems, improve everyday workflows and explore ideas worth pursuing.
 
-This is my space for building things, experimenting with technology and bringing my own ideas to life. From practical desktop software to a personal website and cinematic artwork, I enjoy creating something that feels distinctly my own.
-
-I don't build software just to add more features. I build it to solve a problem, make a workflow easier or explore an idea worth pursuing.
-
-> **Useful beats complicated. Quality beats quantity. Curiosity keeps things moving.**
+> **Useful beats complicated. Quality beats quantity.**
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 
-## 02 // PROJECTS
+## Xar utility family
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Standalone Windows utilities with a common philosophy: local processing, a clear purpose and deliberate simplicity. No shared launcher required.
 
-### 🐦‍🔥 RENDOXAR // HQ
-
-**Personal website · Creative hub**
-
-A home for my gaming worlds, entertainment, hardware, editorials and personal projects. Custom design and a consistent visual identity, built around my interests.
-
-[Explore RendoXar HQ](https://rendoxar.de/)
-
-</td>
-<td width="50%" valign="top">
+| Utility | Purpose | Status |
+| --- | --- | --- |
+| [ImageXar](https://github.com/RendoXar/ImageXar) | Image conversion & resizing | Public |
+| [WallpaperXar](https://github.com/RendoXar/WallpaperXar) | Multi-monitor slideshows | Public |
+| [RenameXar](https://github.com/RendoXar/RenameXar) | Batch file renaming | In planning |
 
 ### ImageXar
 
-<img src="assets/imagexar-banner.svg" alt="ImageXar — by RendoXar" width="100%">
+<a href="https://github.com/RendoXar/ImageXar"><img src="https://raw.githubusercontent.com/RendoXar/ImageXar/main/assets/readme-banner.svg" alt="ImageXar — by RendoXar" width="100%"></a>
 
-**Rust desktop utility · Xar family · GPL-3.0**
+Convert, resize and prepare images in batches — with custom presets, actual output previews and optional verified original relocation.
 
-A focused local image converter with WebP, JPEG and PNG export, resizing, custom size presets, real previews, batch processing and optional verified original relocation. The first member of the Xar utility family.
+**Windows x64 · Rust · GPL-3.0-only**
 
-No accounts. No cloud. No telemetry.
+[Project](https://github.com/RendoXar/ImageXar) · [Releases](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues)
 
-[Source code](https://github.com/RendoXar/ImageXar) · [Releases](https://github.com/RendoXar/ImageXar/releases)
+### WallpaperXar
 
-*Source and downloads become publicly accessible when the repository and release are published.*
+<a href="https://github.com/RendoXar/WallpaperXar"><img src="https://raw.githubusercontent.com/RendoXar/WallpaperXar/main/assets/readme-banner.svg" alt="WallpaperXar — by RendoXar" width="100%"></a>
 
-**GPL-3.0 · Windows x64 · DE / EN**
+Independent desktop wallpaper slideshows for multiple monitors, with individual folders, intervals, playback controls and optional Windows startup.
 
-</td>
-</tr>
-</table>
+**Windows x64 · Rust · GPL-3.0-only**
+
+[Project](https://github.com/RendoXar/WallpaperXar) · [Releases](https://github.com/RendoXar/WallpaperXar/releases) · [Issues & ideas](https://github.com/RendoXar/WallpaperXar/issues)
+
+### RenameXar
+
+<a href="https://github.com/RendoXar/RenameXar"><img src="https://raw.githubusercontent.com/RendoXar/RenameXar/main/assets/readme-banner.svg" alt="RenameXar — by RendoXar" width="100%"></a>
+
+A planned batch renaming utility focused on configurable rules, predictable numbering, previews and conflict-safe file handling. No application release yet.
+
+**Windows (target) · Rust (planned)**
+
+[Project](https://github.com/RendoXar/RenameXar) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues)
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 
-## 03 // TECHNOLOGY & INTERESTS
+## RENDOXAR // HQ
 
-| Area | What I enjoy working with |
-|:---|:---|
-| **Desktop software** | Rust · egui · Local desktop utilities |
-| **Web** | HTML · CSS · JavaScript · Static websites |
-| **Tools & workflows** | Git · GitHub · VS Code · Windows |
-| **Creative work** | Cinematic artwork · Image processing · Interface design |
+**Personal website & creative hub**
+
+A home for my gaming worlds, cinema, music, hardware, editorials and personal projects. A custom design shaped by my interests and a consistent visual identity.
+
+[Explore RendoXar HQ](https://rendoxar.de/)
+
+## Development principles
+
+| Principle | What it means |
+| --- | --- |
+| **Standalone** | Focused utilities rather than a mandatory software suite. |
+| **Local first** | Personal files stay under the user's control; no accounts or telemetry in Xar utilities. |
+| **Transparent** | Public source, documented limits and checksum-verifiable packages for released Xar applications. |
+| **Deliberately simple** | Features should earn their place by solving a real problem. |
+
+[Shared documentation standard](docs/README-STANDARD.md)
+
+## Technology & interests
+
+| Area | Tools & interests |
+| --- | --- |
+| **Desktop** | Rust · egui / eframe · Windows |
+| **Web** | HTML · CSS · JavaScript · Node.js |
+| **Development** | Git · GitHub · GitHub Actions · VS Code |
+| **Creative work** | Image processing · UI design · Cinematic artwork |
 | **Beyond the code** | PC hardware · Gaming · Film · Music |
 
-## 04 // WHAT MATTERS TO ME
-
-- **Practicality:** Build what is actually useful.
-- **Simplicity:** Avoid unnecessary complexity and dependencies.
-- **Privacy:** Keep personal files under the user's control.
-- **Craft:** Make software that feels considered, not just functional.
-- **Learning:** Experiment, question assumptions and improve what already exists.
-
 <img src="assets/section-divider.svg" alt="" width="100%">
 
-## 05 // THE NEXT IDEA
+## A personal project
 
-RendoXar is a personal creative space, not a software company. There is no artificial release schedule, no promise of endless new projects and no need to build everything at once.
-
-Ideas become projects when they make sense. Projects get refined when there is something worth improving.
+RendoXar is my hobby, not a software company. There is no artificial release schedule or promise that every planned project will ship. Ideas become projects when they make sense.
 
 <div align="center">
 
-**Build something useful. Make it yours. Enjoy the process.**
+**Build. Refine. Create.**
 
-*Neugierig bleiben. Ideen ausprobieren. Eigene Wege gehen.*
+*Build something useful. Make it yours. Enjoy the process.*
 
-[**RENDOXAR.DE**](https://rendoxar.de/) &nbsp;·&nbsp; [**GITHUB**](https://github.com/RendoXar)
+[RENDOXAR.DE](https://rendoxar.de/) · [GitHub](https://github.com/RendoXar)
 
 </div>
