@@ -2,7 +2,7 @@
 
 <img src="assets/profile-banner.svg" alt="RENDOXAR // Creative &amp; Tech Hub — Build. Refine. Create." width="100%">
 
-[**🌐 RENDOXAR HQ**](https://rendoxar.de/) &nbsp;·&nbsp; [**◈ GFX STUDIO**](https://github.com/RendoXar/GFX-Studio) &nbsp;·&nbsp; [**↓ DOWNLOADS**](https://github.com/RendoXar/GFX-Studio/releases)
+[**🌐 RENDOXAR HQ**](https://rendoxar.de/) &nbsp;·&nbsp; [**IMAGEXAR**](https://github.com/RendoXar/ImageXar) &nbsp;·&nbsp; [**↓ RELEASES**](https://github.com/RendoXar/ImageXar/releases)
 
 </div>
 
@@ -35,15 +35,19 @@ A home for my gaming worlds, entertainment, hardware, editorials and personal pr
 </td>
 <td width="50%" valign="top">
 
-### ◈ RENDOXAR // GFX STUDIO
+### ImageXar
 
-**Windows desktop application · Open source**
+<img src="assets/imagexar-banner.svg" alt="ImageXar — by RendoXar" width="100%">
 
-A focused image conversion, resizing and visual cropping studio with batch exports, flexible profiles and local processing.
+**Rust desktop utility · Xar family · GPL-3.0**
+
+A focused local image converter with WebP, JPEG and PNG export, resizing, custom size presets, real previews, batch processing and optional verified original relocation. The first member of the Xar utility family.
 
 No accounts. No cloud. No telemetry.
 
-[Source code](https://github.com/RendoXar/GFX-Studio) · [Download](https://github.com/RendoXar/GFX-Studio/releases)
+[Source code](https://github.com/RendoXar/ImageXar) · [Releases](https://github.com/RendoXar/ImageXar/releases)
+
+*Source and downloads become publicly accessible when the repository and release are published.*
 
 **GPL-3.0 · Windows x64 · DE / EN**
 
@@ -57,7 +61,7 @@ No accounts. No cloud. No telemetry.
 
 | Area | What I enjoy working with |
 |:---|:---|
-| **Desktop software** | JavaScript · Node.js · Electron · Sharp |
+| **Desktop software** | Rust · egui · Local desktop utilities |
 | **Web** | HTML · CSS · JavaScript · Static websites |
 | **Tools & workflows** | Git · GitHub · VS Code · Windows |
 | **Creative work** | Cinematic artwork · Image processing · Interface design |
