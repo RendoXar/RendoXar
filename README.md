@@ -77,7 +77,7 @@ A home for my gaming worlds, cinema, music, hardware, editorials and personal pr
 | **Transparent** | Public source, documented limits and checksum-verifiable packages for released Xar applications. |
 | **Deliberately simple** | Features should earn their place by solving a real problem. |
 
-[Shared documentation standard](docs/README-STANDARD.md)
+[Shared documentation standard](docs/README-STANDARD.md) · [SEAMLESS UI design standard](docs/XAR-SEAMLESS-UI.md) · [Function logic workshop](docs/XAR-FUNCTION-LOGIC.md)
 
 ## Technology & interests
 

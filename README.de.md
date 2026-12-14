@@ -77,7 +77,7 @@ Ein Zuhause für meine Spielwelten, Filme, Musik, Hardware, Kolumnen und eigenen
 | **Nachvollziehbar** | Öffentlicher Quellcode, dokumentierte Grenzen und geprüfte Veröffentlichungspakete bei veröffentlichten Xar-Programmen. |
 | **Bewusst einfach** | Neue Funktionen müssen einen konkreten Nutzen bringen. |
 
-[Gemeinsamer Dokumentationsstandard](docs/README-STANDARD.md)
+[Gemeinsamer Dokumentationsstandard](docs/README-STANDARD.md) · [SEAMLESS UI Designstandard](docs/XAR-SEAMLESS-UI.md) · [Werkstatt für Funktionslogik](docs/XAR-FUNCTION-LOGIC.md)
 
 ## Technik & Interessen
 
