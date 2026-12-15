@@ -1,0 +1,30 @@
+# RENDOXAR — Agent entry point
+
+**Compact. Consistent. Focused.** Useful beats complicated.
+GitHub is the sole technical source of truth. This is the shared working agreement, not a feature specification.
+
+## Start here
+1. Read this file and only the target repository's root AGENTS.md.
+2. Check the actual branch/HEAD, version, latest relevant CI or release and current task. Do not infer current status from old chat messages or audit entries.
+3. Read linked detail documents or source files only when needed. Do not routinely load READMEs in both languages, complete audits, old specifications, histories, unrelated repositories, binary assets or lockfiles.
+4. The current source and approved product contract control technical behavior; resolve contradictions explicitly. Historical evidence is not a new task. A newer decision may supersede an older design.
+5. For a new channel, use these same two entry files; no reconstruction of the entire project history.
+
+## Product philosophy
+- Small standalone tools that simplify real tasks; no mandatory suite, shared engine or launcher for Xar utilities.
+- Local-first, no accounts or telemetry in Xar tools. Preserve user data and existing safeguards.
+- Consistent identity, not identical menus. One purpose per view, one canonical state per concept. Avoid speculative features, layers and dependencies.
+- For Xar UI work use [SEAMLESS UI](docs/XAR-SEAMLESS-UI.md); its old ImageXar example is a concept, not the current navigation contract.
+- For new function design use the method in [Function logic](docs/XAR-FUNCTION-LOGIC.md); historical workshop questions are not pending tasks.
+- For public docs use [README standard](docs/README-STANDARD.md), English and German synchronized.
+- For data/storage and updates use [Clean Storage](docs/XAR-CLEAN-STORAGE.md) and [Updater Standard](docs/XAR-UPDATER-STANDARD.md). Product-specific constraints remain local.
+
+## Delivery
+- Follow [Development and acceptance](docs/DEVELOPMENT.md). Define scope and done criteria before work; batch implementation, verification and fixes.
+- Developer can make technical decisions within the agreed task; do not repeatedly ask for access already granted. Never infer release or deployment consent from repository write permissions.
+- No new publication, deployment, scheduled routine, paid extension, secret transfer, destructive cleanup or unrelated redesign by default.
+- Keep approved work intact. No history rewriting, force pushes, reset of user work or blanket file deletion.
+- Record meaningful evidence once. Do not generate a commit, audit or lengthy report for each minor step. Stop when the agreed gate passes; new ideas belong to a later task.
+- Report actual results, unresolved limits and any scope decisions concisely. Do not claim tests, native acceptance or release that did not occur.
+
+**Professional Software. Unprofessional Developers.** Quality Assurance by IG Stein.
