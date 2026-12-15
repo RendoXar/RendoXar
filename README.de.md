@@ -1,105 +1,97 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="RENDOXAR — Build. Refine. Create." width="100%">
+# RENDOXAR
 
-**Eigenständige Software. Kreative Projekte. Ein Ort für eigene Ideen.**
+### // CHAOTIC DEVELOPMENT STUDIO
 
-[RENDOXAR HQ](https://rendoxar.de/) · [Software](#xar-werkzeugfamilie) · [Repositories](https://github.com/RendoXar?tab=repositories)
+**Professional Software. Unprofessional Developers.**
+
+*Compact. Consistent. Focused.*
+
+Eigenständige Software. Klare Aufgaben. Echte Leidenschaft.
+
+[RENDOXAR HQ](https://rendoxar.de/) · [Software](#02--xar-werkzeugfamilie) · [Repositories](https://github.com/RendoXar?tab=repositories)
 
 [English](README.md) · [Deutsch](README.de.md)
 
 </div>
 
-## Willkommen bei RendoXar
+---
 
-Ich bin **RendoXar**, unabhängiger Hobbyentwickler, Technikbegeisterter und Gamer. Hier entstehen eigenständige Desktop-Werkzeuge, meine persönliche Website und kreative Projekte. Ich entwickle Software, weil sie ein konkretes Problem löst, einen Arbeitsablauf verbessert oder eine interessante Idee umsetzt.
+## 01 / Das Studio
+
+RendoXar ist ein unabhängiges Hobbyprojekt für fokussierte Software, kreative Ideen und digitale Leidenschaft. Ich entwickle Werkzeuge, die echte Probleme lösen und alltägliche Arbeitsabläufe verbessern – ohne unnötige Komplexität.
 
 > **Nützlich statt kompliziert. Qualität statt Quantität.**
 
-<img src="assets/section-divider.svg" alt="" width="100%">
+## 02 / Xar-Werkzeugfamilie
 
-## Xar-Werkzeugfamilie
-
-Eigenständige Windows-Werkzeuge mit einem gemeinsamen Anspruch: lokale Verarbeitung, eine klare Aufgabe und bewusst begrenzte Komplexität. Kein gemeinsamer Launcher erforderlich.
-
-| Werkzeug | Aufgabe | Status |
-| --- | --- | --- |
-| [ImageXar](https://github.com/RendoXar/ImageXar) | Bildkonvertierung & Größenanpassung | Öffentlich |
-| [WallpaperXar](https://github.com/RendoXar/WallpaperXar) | Multi-Monitor-Diashows | Öffentlich |
-| [RenameXar](https://github.com/RendoXar/RenameXar) | Stapelumbenennung | In Planung |
+Eigenständig. Lokal. Auf das Wesentliche konzentriert.
 
 ### ImageXar
 
-<a href="https://github.com/RendoXar/ImageXar"><img src="https://raw.githubusercontent.com/RendoXar/ImageXar/main/assets/readme-banner.svg" alt="ImageXar — by RendoXar" width="100%"></a>
+**Verfügbar** · Windows x64 · Rust
 
-Bilder stapelweise konvertieren, skalieren und aufbereiten – mit eigenen Vorlagen, echter Ausgabevorschau und optionaler geprüfter Originalverschiebung.
+Bilder stapelweise konvertieren, skalieren und exportieren – mit individuellen Profilen und echten Ausgabevorschauen.
 
-**Windows x64 · Rust · GPL-3.0-only**
+[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/ImageXar/issues)
 
-[Projekt](https://github.com/RendoXar/ImageXar) · [Veröffentlichungen](https://github.com/RendoXar/ImageXar/releases) · [Feedback](https://github.com/RendoXar/ImageXar/issues)
+---
 
 ### WallpaperXar
 
-<a href="https://github.com/RendoXar/WallpaperXar"><img src="https://raw.githubusercontent.com/RendoXar/WallpaperXar/main/assets/readme-banner.svg" alt="WallpaperXar — by RendoXar" width="100%"></a>
+**Verfügbar** · Windows x64 · Rust
 
-Unabhängige Hintergrundbild-Diashows für mehrere Monitore mit individuellen Ordnern, Intervallen, Wiedergabesteuerung und optionalem Windows-Autostart.
+Unabhängige Hintergrundbild-Diashows für mehrere Monitore mit individuellen Ordnern, Intervallen und Wiedergabesteuerung.
 
-**Windows x64 · Rust · GPL-3.0-only**
+[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/WallpaperXar/issues)
 
-[Projekt](https://github.com/RendoXar/WallpaperXar) · [Veröffentlichungen](https://github.com/RendoXar/WallpaperXar/releases) · [Feedback](https://github.com/RendoXar/WallpaperXar/issues)
+---
 
 ### RenameXar
 
-<a href="https://github.com/RendoXar/RenameXar"><img src="https://raw.githubusercontent.com/RendoXar/RenameXar/main/assets/readme-banner.svg" alt="RenameXar — by RendoXar" width="100%"></a>
+**In Planung** · Windows (Ziel) · Rust (geplant)
 
-Geplantes Werkzeug zur Stapelumbenennung mit konfigurierbaren Regeln, Nummerierung, Vorschau und konfliktbewusstem Umgang mit Dateien. Noch kein Programmrelease.
+Geplante Stapelumbenennung mit konfigurierbaren Regeln, Nummerierung, Vorschau und Konfliktvermeidung. Noch kein Programmrelease.
 
-**Windows (Ziel) · Rust (geplant)**
+[Repository](https://github.com/RendoXar/RenameXar) · [Fehler & Ideen](https://github.com/RendoXar/RenameXar/issues)
 
-[Projekt](https://github.com/RendoXar/RenameXar) · [Feedback](https://github.com/RendoXar/RenameXar/issues)
+[Alle Repositories entdecken](https://github.com/RendoXar?tab=repositories)
 
-<img src="assets/section-divider.svg" alt="" width="100%">
+---
 
-## RENDOXAR // HQ
+## 03 / Unsere Philosophie
 
-**Persönliche Website und Kreativzentrale**
+- **Eigenständig** – Keine verpflichtende Suite. Kein gemeinsamer Launcher.
+- **Lokal zuerst** – Keine Konten oder Telemetrie in Xar-Werkzeugen. Persönliche Dateien bleiben unter deiner Kontrolle.
+- **Nachvollziehbar** – Öffentlicher Quellcode, dokumentierte Grenzen und per Prüfsumme verifizierbare Pakete veröffentlichter Xar-Anwendungen.
+- **Fokussiert** – Funktionen sollen echte Probleme lösen, nicht unnötige Komplexität schaffen.
 
-Ein Zuhause für meine Spielwelten, Filme, Musik, Hardware, Kolumnen und eigenen Projekte. Individuelles Design, persönliche Interessen und eine gemeinsame visuelle Identität.
+[README-Standard](docs/README-STANDARD.md) · [SEAMLESS UI](docs/XAR-SEAMLESS-UI.md) · [Funktionslogik](docs/XAR-FUNCTION-LOGIC.md)
+
+## 04 / RENDOXAR HQ
+
+**Mehr als nur Software.**
+
+Die kreative Heimat von RendoXar – Gaming, Film, Musik, Hardware, Kolumnen und persönliche Projekte.
 
 [RendoXar HQ besuchen](https://rendoxar.de/)
 
-## Entwicklungsprinzipien
+## 05 / Hinter dem Chaos
 
-| Prinzip | Was es bedeutet |
-| --- | --- |
-| **Eigenständig** | Werkzeuge mit eigener Aufgabe, ohne unnötige Abhängigkeit von einer Suite. |
-| **Lokal zuerst** | Persönliche Dateien bleiben unter der Kontrolle des Nutzers; keine Konten oder Telemetrie in den Xar-Werkzeugen. |
-| **Nachvollziehbar** | Öffentlicher Quellcode, dokumentierte Grenzen und geprüfte Veröffentlichungspakete bei veröffentlichten Xar-Programmen. |
-| **Bewusst einfach** | Neue Funktionen müssen einen konkreten Nutzen bringen. |
+Entwickelt aus Leidenschaft, nicht nach Release-Kalender. RendoXar ist ein Hobbyprojekt und kein Softwareunternehmen. Ideen werden zu Projekten, wenn sie einen echten Mehrwert bieten.
 
-[Gemeinsamer Dokumentationsstandard](docs/README-STANDARD.md) · [SEAMLESS UI Designstandard](docs/XAR-SEAMLESS-UI.md) · [Werkstatt für Funktionslogik](docs/XAR-FUNCTION-LOGIC.md)
+Rust · egui · HTML · CSS · JavaScript · Git
 
-## Technik & Interessen
-
-| Bereich | Werkzeuge & Themen |
-| --- | --- |
-| **Desktop** | Rust · egui / eframe · Windows |
-| **Web** | HTML · CSS · JavaScript · Node.js |
-| **Entwicklung** | Git · GitHub · GitHub Actions · VS Code |
-| **Kreatives** | Bildbearbeitung · UI-Design · Cinematic Artwork |
-| **Abseits des Codes** | PC hardware · Gaming · Film · Music |
-
-<img src="assets/section-divider.svg" alt="" width="100%">
-
-## Ein persönliches Projekt
-
-RendoXar ist mein Hobby und kein Softwareunternehmen. Es gibt keinen künstlichen Veröffentlichungsrhythmus und kein Versprechen, jedes geplante Projekt umzusetzen. Ideen werden zu Projekten, wenn sie einen Sinn ergeben.
+---
 
 <div align="center">
 
-**Build. Refine. Create.**
+**RENDOXAR**
 
-*Neugierig bleiben. Ideen ausprobieren. Eigene Wege gehen.*
+*Compact. Consistent. Focused.*
+
+Quality Assurance by **IG Stein.**
 
 [RENDOXAR.DE](https://rendoxar.de/) · [GitHub](https://github.com/RendoXar)
 
