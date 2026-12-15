@@ -10,6 +10,13 @@ GitHub is the sole technical source of truth. This is the shared working agreeme
 4. The current source and approved product contract control technical behavior; resolve contradictions explicitly. Historical evidence is not a new task. A newer decision may supersede an older design.
 5. For a new channel, use these same two entry files; no reconstruction of the entire project history.
 
+## Channel ownership and routing
+- Before accepting or executing a task, verify it belongs to the current channel's assigned scope. If it does not, explicitly decline it in this channel, name the responsible channel and ask the project owner to continue there. Do not start implementation, design, editorial work or repository changes for another channel.
+- Project leadership coordinates strategy, priorities, shared standards, approvals and cross-product conflicts; it does not replace the specialist channels. Unclear or genuinely cross-channel assignments go to project leadership.
+- Specialist ownership: ImageXar — image processing; WallpaperXar — wallpaper management; RenameXar — file renaming; Control Center — local HQ editorial and administration software (CONTROL-CENTER); Homepage — technical website work (HQ, development branch; main is live); Design Studio — shared product design and UI concepts; Render Studio — graphics and visual assets; Redaktion — news, patchnotes and editorial content. Each product channel owns its own implementation and quality assurance.
+- Targeted read-only interface and compatibility checks may be necessary within an agreed task; they do not transfer ownership or authorize changes in another channel's repository.
+- These boundaries apply equally to existing and replacement chats. At initialization, explicitly establish the channel identity and scope; technical channels read this file and the relevant product AGENTS.md and verify actual state. Creative channels load technical references only when needed. If the channel identity is missing or unclear, establish it before accepting a specialist task; never silently adopt a different role.
+
 ## Product philosophy
 - Small standalone tools that simplify real tasks; no mandatory suite, shared engine or launcher for Xar utilities.
 - Local-first, no accounts or telemetry in Xar tools. Preserve user data and existing safeguards.
