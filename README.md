@@ -16,7 +16,7 @@ Independent software. Clear purpose. Genuine passion.
 
 </div>
 
----
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## 01 / The studio
 
@@ -24,50 +24,46 @@ RendoXar is an independent hobby project built around focused software, creative
 
 > **Useful beats complicated. Quality beats quantity.**
 
+<img src="assets/section-divider.svg" alt="" width="100%">
+
 ## 02 / Xar utility family
 
 Standalone. Local. Focused on what matters.
 
-### ImageXar
-
-**Available** · Windows x64 · Rust
-
-Convert, resize and export images in batches — with custom profiles and actual output previews.
-
-[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues)
-
----
-
-### WallpaperXar
-
-**Available** · Windows x64 · Rust
-
-Independent wallpaper slideshows across multiple monitors, with individual folders, intervals and playback controls.
-
-[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Issues & ideas](https://github.com/RendoXar/WallpaperXar/issues)
-
----
-
-### RenameXar
-
-**In planning** · Windows (target) · Rust (planned)
-
-Planned batch file renaming with configurable rules, numbering, previews and conflict prevention. No application release yet.
-
-[Repository](https://github.com/RendoXar/RenameXar) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues)
+| Utility | Status / Platform | Purpose & links |
+| --- | --- | --- |
+| 🖼️ **ImageXar** | **Available**<br>Windows x64 · Rust | Convert, resize and export images in batches — with custom profiles and actual output previews.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues) |
+| 🖥️ **WallpaperXar** | **Available**<br>Windows x64 · Rust | Independent wallpaper slideshows across multiple monitors, with individual folders, intervals and playback controls.<br>[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Issues & ideas](https://github.com/RendoXar/WallpaperXar/issues) |
+| 📂 **RenameXar** | **In planning**<br>Windows (target) · Rust (planned) | Planned batch file renaming with configurable rules, numbering, previews and conflict prevention. No application release yet.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues) |
 
 [Explore all repositories](https://github.com/RendoXar?tab=repositories)
 
----
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## 03 / Our philosophy
 
-- **Standalone** — No mandatory suite. No shared launcher.
-- **Local first** — No accounts or telemetry in Xar utilities. Personal files stay under your control.
-- **Transparent** — Public source code, documented limits and checksum-verifiable packages for released Xar applications.
-- **Focused** — Features should solve real problems, not add unnecessary complexity.
+<table>
+  <tr>
+    <td width="44" align="center" valign="top">📦</td>
+    <td valign="top"><strong>Standalone</strong><br>No mandatory suite. No shared launcher.</td>
+  </tr>
+  <tr>
+    <td width="44" align="center" valign="top">🛡️</td>
+    <td valign="top"><strong>Local first</strong><br>No accounts or telemetry in Xar utilities. Personal files stay under your control.</td>
+  </tr>
+  <tr>
+    <td width="44" align="center" valign="top">🔎</td>
+    <td valign="top"><strong>Transparent</strong><br>Public source code, documented limits and checksum-verifiable packages for released Xar applications.</td>
+  </tr>
+  <tr>
+    <td width="44" align="center" valign="top">🎯</td>
+    <td valign="top"><strong>Focused</strong><br>As much as necessary. As little as possible.</td>
+  </tr>
+</table>
 
 [README standard](docs/README-STANDARD.md) · [SEAMLESS UI](docs/XAR-SEAMLESS-UI.md) · [Function logic](docs/XAR-FUNCTION-LOGIC.md)
+
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## 04 / RENDOXAR HQ
 
@@ -75,7 +71,9 @@ Planned batch file renaming with configurable rules, numbering, previews and con
 
 The creative home of RendoXar — gaming, cinema, music, hardware, editorials and personal projects.
 
-[Explore RendoXar HQ](https://rendoxar.de/)
+🌐 **[rendoxar.de](https://rendoxar.de/)**
+
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## 05 / Behind the chaos
 
@@ -83,13 +81,17 @@ Built out of passion, not to meet a release calendar. RendoXar is a hobby projec
 
 Rust · egui · HTML · CSS · JavaScript · Git
 
----
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 <div align="center">
 
 **RENDOXAR**
 
+**Professional Software. Unprofessional Developers.**
+
 *Compact. Consistent. Focused.*
+
+<img src="assets/section-divider.svg" alt="" width="66%">
 
 Quality Assurance by **IG Stein.**
 
