@@ -14,7 +14,7 @@ GitHub is the sole technical source of truth. This is the shared working agreeme
 - Small standalone tools that simplify real tasks; no mandatory suite, shared engine or launcher for Xar utilities.
 - Local-first, no accounts or telemetry in Xar tools. Preserve user data and existing safeguards.
 - Consistent identity, not identical menus. One purpose per view, one canonical state per concept. Avoid speculative features, layers and dependencies.
-- For Xar UI work use [SEAMLESS UI](docs/XAR-SEAMLESS-UI.md); its old ImageXar example is a concept, not the current navigation contract.
+- For all UI design, planning, implementation and review in ImageXar, WallpaperXar and RenameXar, read and apply [XAR DESIGN MASTER 1.0 / SEAMLESS UI](docs/XAR-SEAMLESS-UI.md). The approved visual baseline is ImageXar v0.7.0 (15 December 2026); keep product-specific workflows and allow small functional adaptations that preserve the shared identity. Coordinate fundamental changes with project leadership; this standard does not authorize code changes or releases.
 - For new function design use the method in [Function logic](docs/XAR-FUNCTION-LOGIC.md); historical workshop questions are not pending tasks.
 - For public docs use [README standard](docs/README-STANDARD.md), English and German synchronized.
 - For data/storage and updates use [Clean Storage](docs/XAR-CLEAN-STORAGE.md) and [Updater Standard](docs/XAR-UPDATER-STANDARD.md). Product-specific constraints remain local.
