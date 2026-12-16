@@ -32,7 +32,7 @@ Eigenständig. Lokal. Auf das Wesentliche konzentriert.
 
 | Werkzeug | Status / Plattform | Aufgabe & Links |
 | --- | --- | --- |
-| 🖼️ **ImageXar** | **Verfügbar**<br>Windows x64 · Rust / Slint | Bilder stapelweise konvertieren, skalieren und exportieren – individuelle Profile, echte Ausgabevorschauen und eine ressourcenschonende SEAMLESS-Oberfläche mit Slint-Software-Rendering.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/ImageXar/issues) |
+| 🖼️ **ImageXar** | **Verfügbar** · 0.8.3<br>Windows x64 · Rust / Slint | Lokale Bildkonvertierung und Größenanpassung im Stapel – responsive Galerie, kompakte Profile, optionale Kategorie-Unterordner und echte Ausgabevorschauen in der Slint-basierten SEAMLESS-Oberfläche.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/ImageXar/issues) |
 | 🖥️ **WallpaperXar** | **Verfügbar**<br>Windows x64 · Rust | Unabhängige Hintergrundbild-Diashows für mehrere Monitore mit individuellen Ordnern, Intervallen und Wiedergabesteuerung.<br>[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/WallpaperXar/issues) |
 | 📂 **RenameXar** | **In Planung**<br>Windows (Ziel) · Rust (geplant) | Geplante Stapelumbenennung mit konfigurierbaren Regeln, Nummerierung, Vorschau und Konfliktvermeidung. Noch kein Programmrelease.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Fehler & Ideen](https://github.com/RendoXar/RenameXar/issues) |
 
