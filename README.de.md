@@ -32,7 +32,7 @@ Eigenständig. Lokal. Auf das Wesentliche konzentriert.
 
 | Werkzeug | Status / Plattform | Aufgabe & Links |
 | --- | --- | --- |
-| 🖼️ **ImageXar** | **Verfügbar**<br>Windows x64 · Rust | Bilder stapelweise konvertieren, skalieren und exportieren – mit individuellen Profilen und echten Ausgabevorschauen.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/ImageXar/issues) |
+| 🖼️ **ImageXar** | **Verfügbar**<br>Windows x64 · Rust / Slint | Bilder stapelweise konvertieren, skalieren und exportieren – individuelle Profile, echte Ausgabevorschauen und eine ressourcenschonende SEAMLESS-Oberfläche mit Slint-Software-Rendering.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/ImageXar/issues) |
 | 🖥️ **WallpaperXar** | **Verfügbar**<br>Windows x64 · Rust | Unabhängige Hintergrundbild-Diashows für mehrere Monitore mit individuellen Ordnern, Intervallen und Wiedergabesteuerung.<br>[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Fehler & Ideen](https://github.com/RendoXar/WallpaperXar/issues) |
 | 📂 **RenameXar** | **In Planung**<br>Windows (Ziel) · Rust (geplant) | Geplante Stapelumbenennung mit konfigurierbaren Regeln, Nummerierung, Vorschau und Konfliktvermeidung. Noch kein Programmrelease.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Fehler & Ideen](https://github.com/RendoXar/RenameXar/issues) |
 
@@ -79,7 +79,7 @@ Die kreative Heimat von RendoXar – Gaming, Film, Musik, Hardware, Kolumnen und
 
 Entwickelt aus Leidenschaft, nicht nach Release-Kalender. RendoXar ist ein Hobbyprojekt und kein Softwareunternehmen. Ideen werden zu Projekten, wenn sie einen echten Mehrwert bieten.
 
-Rust · egui · HTML · CSS · JavaScript · Git
+Rust · Slint · HTML · CSS · JavaScript · Git
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 

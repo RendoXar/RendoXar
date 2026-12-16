@@ -32,7 +32,7 @@ Standalone. Local. Focused on what matters.
 
 | Utility | Status / Platform | Purpose & links |
 | --- | --- | --- |
-| 🖼️ **ImageXar** | **Available**<br>Windows x64 · Rust | Convert, resize and export images in batches — with custom profiles and actual output previews.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues) |
+| 🖼️ **ImageXar** | **Available**<br>Windows x64 · Rust / Slint | Convert, resize and export images in batches — custom profiles, actual output previews and a lightweight Slint software-rendered SEAMLESS interface.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues) |
 | 🖥️ **WallpaperXar** | **Available**<br>Windows x64 · Rust | Independent wallpaper slideshows across multiple monitors, with individual folders, intervals and playback controls.<br>[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Issues & ideas](https://github.com/RendoXar/WallpaperXar/issues) |
 | 📂 **RenameXar** | **In planning**<br>Windows (target) · Rust (planned) | Planned batch file renaming with configurable rules, numbering, previews and conflict prevention. No application release yet.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues) |
 
@@ -79,7 +79,7 @@ The creative home of RendoXar — gaming, cinema, music, hardware, editorials an
 
 Built out of passion, not to meet a release calendar. RendoXar is a hobby project, not a software company. Ideas become projects when they offer genuine value.
 
-Rust · egui · HTML · CSS · JavaScript · Git
+Rust · Slint · HTML · CSS · JavaScript · Git
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 
