@@ -34,7 +34,7 @@ Standalone. Local. Focused on what matters.
 | --- | --- | --- |
 | 🖼️ **ImageXar** | **Available** · 0.8.3<br>Windows x64 · Rust / Slint | Local batch conversion and resizing — responsive gallery, compact profiles, optional category folders and actual output previews in the Slint-based SEAMLESS interface.<br>[Repository](https://github.com/RendoXar/ImageXar) · [Downloads](https://github.com/RendoXar/ImageXar/releases) · [Issues & ideas](https://github.com/RendoXar/ImageXar/issues) |
 | 🖥️ **WallpaperXar** | **Available**<br>Windows x64 · Rust | Independent wallpaper slideshows across multiple monitors, with individual folders, intervals and playback controls.<br>[Repository](https://github.com/RendoXar/WallpaperXar) · [Downloads](https://github.com/RendoXar/WallpaperXar/releases) · [Issues & ideas](https://github.com/RendoXar/WallpaperXar/issues) |
-| 📂 **RenameXar** | **In planning**<br>Windows (target) · Rust (planned) | Planned batch file renaming with configurable rules, numbering, previews and conflict prevention. No application release yet.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues) |
+| 📂 **RenameXar** | **Available** · 0.1.0<br>Windows x64 · Rust / Slint | Fully portable local batch renaming with live preview, 13 combinable rules, reusable profiles and checked recovery.<br>[Repository](https://github.com/RendoXar/RenameXar) · [Downloads](https://github.com/RendoXar/RenameXar/releases) · [Issues & ideas](https://github.com/RendoXar/RenameXar/issues) |
 
 [Explore all repositories](https://github.com/RendoXar?tab=repositories)
 
