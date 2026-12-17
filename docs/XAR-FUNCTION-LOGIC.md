@@ -1,8 +1,6 @@
 # Xar function logic / Funktionslogik
 
-Status: working document, 2026-12-14. The organization of functionality is the next design task. The following questions and review criteria are proposals for joint refinement, not a finalized product specification or authorization to change code.
-
-The approved visual direction is [RENDOXAR // SEAMLESS UI](XAR-SEAMLESS-UI.md).
+Status: consolidated method, approved and effective 2026-12-17. Replaces the old ImageXar workshop as the general working method, not the local product contracts. No implementation authorization. Visual direction: [XAR DESIGN MASTER / SEAMLESS UI](XAR-SEAMLESS-UI.md).
 
 ## 01 / Method
 
@@ -11,44 +9,37 @@ Before implementing or redesigning a utility, map its actual daily workflow and 
 | Item | Question |
 | --- | --- |
 | Purpose | Which real user task does it solve? |
-| Home | Where is its canonical menu? |
+| Home | Where is its canonical view or control? |
 | Input | What selection, data or configuration does it require? |
-| State | What is shared across menus, session-only or persisted? |
+| State | What is shared across views, session-only or persisted? |
 | Effect | What does it change and what must remain unchanged? |
 | Feedback | What does the user see on success, empty state or failure? |
 | Safety | When is an action disabled, confirmed, cancelled or recoverable? |
+| Evidence | Which checks establish the intended behavior, and which remain open? |
 
-Prefer a small number of clear tasks rather than a menu per technical setting. One shared state per concept; navigation must not silently change a job. Avoid duplicate independent controls, hidden state changes and accidental destructive actions.
+Prefer a small number of clear tasks rather than one menu per technical setting. One shared state per concept; navigation must not silently change a job. Avoid duplicate independent controls, hidden state changes and accidental destructive actions. Separate temporary working copies from saved configuration. Preview and validation are not permission to write; capture the checked state, invalidate stale results on change and require explicit consent for destructive or consequential operations. Product contracts determine exact boundaries; do not apply file-rename semantics to every tool.
 
-## 02 / ImageXar workshop
+## 02 / Established product flows — examples, not common requirements
 
-Candidate flow: import → select images → configure export → inspect actual output → execute → inspect results. Profiles and folders are durable configuration, not mandatory stops in every job.
+| Product | Established task and configuration pattern | Current reference |
+| --- | --- | --- |
+| ImageXar | Images (gallery and global folders) → Outputs → required manual Crop → Review → explicit Convert → Results; automatic outputs skip mandatory crop. Profiles are management, not a stage. | [Architecture](https://github.com/RendoXar/ImageXar/blob/3c71b21130e5daaa4cf29c4afa5c1e674dfdee65/docs/ARCHITECTURE.md) |
+| WallpaperXar | Direct monitor workspace; independent monitor folders, intervals, manual/automatic mode and playback; optional tray/startup. No guided export or job sequence. | [Product entry](https://github.com/RendoXar/WallpaperXar/blob/98cf2dfe4e566bc3207a53f8a8b846e8e0ffad6c/AGENTS.md) |
+| RenameXar | Import and select → compose ordered rules and preview from original names → check selected plan → explicit rename → history/checked recovery. View filters do not change underlying selection; unresolved recovery blocks new mutations. | [Contract](https://github.com/RendoXar/RenameXar/blob/6a11233d9b480ee853a72240e7d9e4c9d01b8a4b/docs/PRODUCT-SPECIFICATION.md) · [implementation and acceptance](https://github.com/RendoXar/RenameXar/blob/6a11233d9b480ee853a72240e7d9e4c9d01b8a4b/docs/RENAMEXAR-0.1.0-ACCEPTANCE.md) |
 
-| Area | Questions to settle |
-| --- | --- |
-| Images | Import, reorder if necessary, remove from list versus delete on disk; interaction with persistent image strip. |
-| Preview | Selected source and active output; independent crop per profile; stale and unavailable preview; quick navigation. |
-| Export | Single versus multiple outputs; job-wide options; exact output count; effect of changing a profile. |
-| Profiles | Creation, editing, saving, deletion; temporary output versus durable profile; preserve active selections. |
-| Folders | Global versus profile destination; unavailable folders, collisions, archive destination. |
-| Execution | Validation before starting, original relocation consent, cancellation, progress, partial failure, results and retry. |
-| Settings | Language, updates, maintenance; preserve working state and existing updater safeguards. |
+Product-specific rules and remaining test limits stay in their own repositories. Current release availability is checked separately. Do not re-open old workshop questions or copy ImageXar's retired Locations view. Review meaningful transitions for the affected task: changing inputs after preview, switching selections, editing a stored profile, unavailable destination, cancellation, partial failure, returning from settings and recovery. These are examples, not a mandatory test matrix for every task.
 
-Review particularly: importing another image after configuring a job; switching from single to multiple and back; editing/deleting an active profile; a destination disappearing; cancellation halfway through; successful outputs with a failed second output; returning from settings. Existing original protection and updater standards remain constraints.
+## 03 / New tools and security-critical work
 
-## 03 / Next tools
+Define the actual user problem, workflow, state, persistent data, external boundaries and failure behavior before the screen concept or framework. A new product is planning-only until implementation evidence exists. PassXar is currently planning only; its threat model must define permitted handling of secrets, randomness, memory lifetime, clipboard/OS integration, persistence and failure modes before implementation. These are design questions, not implemented features or security guarantees. Do not promise control of all OS-managed traces. Safety and privacy outrank RAM or visual targets; do not omit required verification, memory handling or warnings to reach them. Document approved exceptions and residual risks in the product specification.
 
-WallpaperXar and RenameXar require their own task maps and interaction contracts. Do not copy ImageXar's menus simply for consistency. Define shared behavior only where the underlying task is shared.
-
-No new framework, central launcher, automation or architecture layer is required. Finalize the specific function logic together, then agree on the screen design, implement, test and accept the native result.
+No new framework, central launcher, automation or architecture layer is required simply for consistency. Finalize the specific function logic together, agree on screen design, implement within approval, then test and accept the native result. [Development and acceptance](DEVELOPMENT.md) controls evidence and release gates.
 
 ---
 
 # Deutsch
 
-Status: Arbeitsgrundlage, 14.12.2026. Die Organisation der Funktionen ist der nächste Schwerpunkt. Die folgenden Fragen und Prüfpunkte sind Vorschläge zur gemeinsamen Ausarbeitung, keine abgeschlossene Funktionsspezifikation und keine Freigabe für Programmänderungen.
-
-Verbindliche Designrichtung: [RENDOXAR // SEAMLESS UI](XAR-SEAMLESS-UI.md).
+Status: konsolidierte Arbeitsmethode, freigegeben und wirksam seit 17.12.2026. Ersetzt die alte ImageXar-Konzeptwerkstatt als allgemeines Vorgehen, nicht die lokalen Produktverträge. Keine Programmfreigabe. Visuelle Grundlage: [XAR DESIGN MASTER / SEAMLESS UI](XAR-SEAMLESS-UI.md).
 
 ## 01 / Vorgehen
 
@@ -57,33 +48,30 @@ Vor Entwicklung oder Umbau eines Werkzeugs den tatsächlichen Arbeitsablauf und 
 | Punkt | Frage |
 | --- | --- |
 | Zweck | Welches konkrete Problem löst sie? |
-| Hauptplatz | In welches Menü gehört sie? |
+| Hauptplatz | In welche Ansicht oder welches Bedienelement gehört sie? |
 | Voraussetzung | Welche Auswahl, Daten und Einstellungen benötigt sie? |
 | Zustand | Was gilt gemeinsam, nur in der Sitzung oder dauerhaft? |
 | Wirkung | Was verändert sie, was muss unverändert bleiben? |
 | Rückmeldung | Was sieht der Nutzer bei Erfolg, leerem Zustand oder Fehler? |
 | Sicherheit | Wann ist eine Aktion gesperrt, bestätigt, abbrechbar oder wiederherstellbar? |
+| Nachweis | Welche Prüfungen belegen das gewünschte Verhalten, was bleibt offen? |
 
-Wenige klare Aufgaben statt eines Menüs für jede technische Einstellung. Pro Konzept ein gemeinsamer Zustand. Navigation verändert nicht unbemerkt den Auftrag. Keine doppelten unabhängigen Bedienelemente, versteckten Zustandsänderungen oder versehentlich destruktiven Aktionen.
+Wenige klare Aufgaben statt eines Menüs für jede technische Einstellung. Pro Konzept ein gemeinsamer Zustand. Navigation verändert nicht unbemerkt den Auftrag. Keine doppelten unabhängigen Bedienelemente, versteckten Zustandsänderungen oder versehentlich destruktiven Aktionen. Arbeitskopien von dauerhaft gespeicherten Einstellungen trennen. Vorschau und Prüfung sind keine Schreiberlaubnis; geprüften Zustand festhalten, veraltete Ergebnisse bei Änderung verwerfen und für destruktive oder folgenreiche Aktionen ausdrückliche Zustimmung verlangen. Konkrete Grenzen legt der Produktvertrag fest; RenameXar-Dateisemantik nicht auf jedes Werkzeug übertragen.
 
-## 02 / ImageXar – nächste Konzeptarbeit
+## 02 / Etablierte Produktabläufe – Beispiele, keine gemeinsamen Pflichtabläufe
 
-Vorgeschlagener Ablauf: Import → Bildauswahl → Exportauftrag → Ausgabevorschau → Ausführung → Ergebnis. Profile und Ordner sind dauerhafte Konfiguration, keine Pflichtstationen für jeden Auftrag.
+Die verlinkten Referenzen in Abschnitt 02 der englischen Fassung gelten auch hier.
 
-| Bereich | Gemeinsam zu klären |
+| Produkt | Etablierter Ablauf und Konfiguration |
 | --- | --- |
-| Bilder | Import, ggf. Reihenfolge, aus Liste entfernen statt Datei löschen; Zusammenspiel mit Bilderband. |
-| Vorschau | Ausgewähltes Bild und aktive Ausgabe; unabhängige Ausschnitte; veraltete oder fehlende Vorschau; Schnellwechsel. |
-| Export | Einzel-/Mehrfachausgabe, auftragsweite Optionen, genaue Ausgabeanzahl, Auswirkungen von Profiländerungen. |
-| Profile | Anlegen, bearbeiten, speichern, löschen; individuelle Ausgabe und dauerhaftes Profil; aktive Auswahl erhalten. |
-| Ordner | Standard- und Profilziele, nicht erreichbare Ordner, Namenskonflikte, Originalarchiv. |
-| Ausführung | Vorabprüfung, Bestätigung der Originalverschiebung, Abbruch, Fortschritt, Teilfehler, Ergebnisse und Wiederholung. |
-| Einstellungen | Sprache, Updates, Wartung; Arbeitszustand und bestehende Update-Sicherheit erhalten. |
+| ImageXar | Bilder (Galerie und globale Ordner) → Ausgaben → notwendiger manueller Zuschnitt → Prüfung → ausdrückliches Konvertieren → Ergebnis; automatische Ausgaben überspringen Pflichtzuschnitt. Profile sind Verwaltung, keine Station. |
+| WallpaperXar | Direkte Monitorarbeitsfläche mit unabhängigen Ordnern, Intervallen, manuellem/automatischem Modus und Wiedergabe; optional Tray/Autostart. Keine geführte Export- oder Auftragsfolge. |
+| RenameXar | Import und Auswahl → geordnete Regeln und Vorschau aus Originalnamen → ausgewählten Auftrag prüfen → ausdrückliche Umbenennung → Verlauf/geprüfte Wiederherstellung. Ansichtsfilter ändern die Auswahl nicht; offene Wiederherstellung blockiert neue Änderungen. |
 
-Besonders prüfen: weitere Bilder nach Auftragskonfiguration importieren; Einzel-/Mehrfachmodus hin und zurück; aktives Profil bearbeiten oder löschen; Zielordner fällt weg; Abbruch mitten im Auftrag; erste Ausgabe erfolgreich, zweite fehlerhaft; Rückkehr aus Einstellungen. Originalschutz und vorhandener Updater-Standard bleiben Randbedingungen.
+Produktspezifische Regeln und verbleibende Prüfgrenzen bleiben im jeweiligen Repository. Veröffentlichung separat prüfen. Alte Werkstattfragen nicht neu öffnen und die entfallene ImageXar-Ansicht Speicherorte nicht kopieren. Relevante Übergänge der betroffenen Aufgabe prüfen: geänderte Eingaben nach Vorschau, Auswahlwechsel, Bearbeiten eines gespeicherten Profils, nicht erreichbares Ziel, Abbruch, Teilfehler, Rückkehr aus Einstellungen und Wiederherstellung. Beispiele, keine verpflichtende vollständige Matrix für jeden Auftrag.
 
-## 03 / Weitere Werkzeuge
+## 03 / Neue Werkzeuge und sicherheitskritische Aufgaben
 
-WallpaperXar und RenameXar erhalten jeweils eigene Ablaufmodelle und Funktionskonzepte. Nicht einfach ImageXar-Menüs kopieren. Gemeinsames Verhalten nur dort definieren, wo auch die Aufgabe gemeinsam ist.
+Vor Oberflächenkonzept oder Framework das tatsächliche Problem, Ablauf, Zustand, dauerhafte Daten, externe Grenzen und Fehlerverhalten definieren. Ein neues Produkt bleibt Planung, bis Implementierungsnachweise vorliegen. PassXar befindet sich ausschließlich in Planung; sein Bedrohungsmodell muss den zulässigen Umgang mit Geheimnissen, Zufall, Lebensdauer im Speicher, Zwischenablage/OS-Integration, Persistenz und Fehlerfällen vor Implementierung festlegen. Das sind Planungsfragen, keine implementierten Funktionen oder Sicherheitsgarantien. Keine Kontrolle über alle betriebssystemeigenen Spuren versprechen. Sicherheit und Datenschutz haben Vorrang vor RAM- oder Optikzielen; notwendige Prüfungen, Speicherbehandlung oder Warnungen nicht dafür weglassen. Genehmigte Ausnahmen und Restrisiken in der Produktspezifikation dokumentieren.
 
-Keine neue Engine, kein zentraler Launcher, keine automatische Routine und keine zusätzliche Architekturschicht nötig. Erst gemeinsam konkrete Funktionslogik abschließen, dann Oberfläche freigeben, umsetzen, testen und unter Windows abnehmen.
+Keine neue Engine, kein zentraler Launcher, keine automatische Routine und keine zusätzliche Architekturschicht allein zur Vereinheitlichung nötig. Erst konkrete Funktionslogik gemeinsam abschließen, Oberfläche freigeben, im genehmigten Umfang umsetzen, dann nativ prüfen und abnehmen. [Entwicklung und Abnahme](DEVELOPMENT.md) regelt Nachweise und Freigabe.
