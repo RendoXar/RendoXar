@@ -73,6 +73,12 @@ Die kreative Heimat von RendoXar – Gaming, Film, Musik, Hardware, Kolumnen und
 
 🌐 **[rendoxar.de](https://rendoxar.de/)**
 
+### ⚙️ Control Center
+
+**2.0.2 — Quality & Data Integrity Update** · Konsolidiert / Wartungsphase
+
+Private lokale Redaktions- und Verwaltungssoftware für RendoXar HQ. Gezielte automatisierte Prüfungen und eine praktische Teilabnahme unter Windows sind abgeschlossen. Eigenständig und nicht Teil der Xar-Open-Source-Produktfamilie; nicht öffentlich verfügbar.
+
 <img src="assets/section-divider.svg" alt="" width="100%">
 
 ## 05 / Hinter dem Chaos
